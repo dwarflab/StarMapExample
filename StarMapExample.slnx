@@ -1,0 +1,21 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Folder Name="/解决方案项/">
+    <File Path="LICENSE.txt" />
+    <File Path="README.md" />
+    <File Path="README_CN.md" />
+  </Folder>
+  <Project Path="StarMapExample.Android/StarMapExample.Android.csproj">
+    <Platform Solution="*|x64" Project="x64" />
+    <Deploy Solution="*|x64" />
+  </Project>
+  <Project Path="StarMapExample.Desktop/StarMapExample.Desktop.csproj">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+  <Project Path="StarMapExample/StarMapExample.csproj">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+</Solution>

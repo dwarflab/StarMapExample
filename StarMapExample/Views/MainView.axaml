@@ -1,0 +1,32 @@
+﻿<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:vm="clr-namespace:StarMapExample.ViewModels"
+             xmlns:controls="clr-namespace:StarMapExample.Controls"
+             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+             x:Class="StarMapExample.Views.MainView"
+             >
+
+    <Grid>
+	    <controls:StarMapOpenglControl 
+            x:Name="StarMapControl"
+        />
+
+        <!-- Usage Instructions (Bottom Left) -->
+        <Border HorizontalAlignment="Left" 
+                VerticalAlignment="Bottom" 
+                Margin="10"
+                Background="White"
+                Opacity="0.9"
+                CornerRadius="5"
+                Padding="10">
+            <StackPanel Spacing="3">
+            <TextBlock Text="Controls:" FontWeight="Bold" FontSize="12"/>
+            <TextBlock Text="• Mouse drag: Pan view" FontSize="10"/>
+            <TextBlock Text="• Mouse wheel: Zoom" FontSize="10"/>
+            <TextBlock Text="• Settings button: Configure" FontSize="10"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</UserControl>
