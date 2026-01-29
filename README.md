@@ -18,6 +18,7 @@ Please note that this project focuses on demonstrating code integration, rather 
 
 ### Requirements
 
+- Visual Studio 2026
 - .NET 10 SDK
 - Android SDK (if Android development is needed)
 

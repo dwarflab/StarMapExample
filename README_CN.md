@@ -18,6 +18,7 @@
 
 ### 环境要求
 
+- Visual Studio 2026
 - .NET 10 SDK
 - Android SDK (如需进行 Android 开发)
 
